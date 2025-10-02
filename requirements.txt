@@ -1,0 +1,34 @@
+# requirements.txt for Zalgo LLM Prototype
+
+# No external libraries are strictly required for the *prototype* structure
+# as implemented (using placeholders).
+
+# If you were to implement non-placeholder components, you might need:
+#
+# For a custom tokenizer (example using Hugging Face):
+# tokenizers>=0.15.0
+# transformers>=4.30.0
+# datasets>=2.10.0 # For loading training data
+#
+# For LLM integration (example using OpenAI):
+# openai>=1.0.0
+# python-dotenv>=1.0.0 # To load API keys from .env
+#
+# For file-based memory or more complex data handling:
+# PyYAML>=6.0 # If using YAML for config/memory
+# pandas>=2.0.0 # If handling tabular data
+#
+# For vector store memory:
+# chromadb>=0.4.0
+# faiss-cpu # or faiss-gpu
+# sentence-transformers>=2.2.0 # For generating embeddings
+#
+# For web scraping (if implementing data collection):
+# beautifulsoup4>=4.11.0
+# requests>=2.28.0
+# scrapy>=2.8.0
+#
+# For code AST parsing:
+# ast # (Built-in)
+
+# For now, this file is intentionally minimal for the prototype structure.
